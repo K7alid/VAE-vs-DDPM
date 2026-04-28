@@ -107,7 +107,9 @@ This will:
 **Training Curves:**
 ![DDPM Training Curves](DDPM/output/DDPM%20Training%20Curves.png)
 
-**Denoising Video:** [Watch Video](DDPM/output/denoising_video.mp4) ⬇️
+**Denoising Process:**
+
+<img src="DDPM/output/denoising_demo.gif" width="800"/>
 
 **Training Log:** `DDPM/output/DDPM_training.log`
 

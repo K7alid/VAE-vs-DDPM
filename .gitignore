@@ -8,3 +8,6 @@ data/
 # Per-epoch training images (generated during training, 100+ images)
 VAE/output/images/
 DDPM/output/images/
+
+# Large video file (replaced with GIF in README)
+DDPM/output/denoising_video.mp4
