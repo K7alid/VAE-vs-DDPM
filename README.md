@@ -109,7 +109,7 @@ This will:
 
 **Denoising Process:**
 
-<img src="DDPM/output/denoising_demo.gif" width="800"/>
+![DDPM Denoising Demo](DDPM/output/denoising_demo.gif)
 
 **Training Log:** `DDPM/output/DDPM_training.log`
 
