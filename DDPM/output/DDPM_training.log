@@ -1,0 +1,70 @@
+2026-04-28 19:32:43,624 - INFO - Started DDPM Training
+2026-04-28 19:32:43,908 - INFO - DDPM Model Parameters: 4,716,737
+2026-04-28 19:34:37,483 - INFO - ====> DDPM Epoch: 1 Train Loss: 0.0727 | Val Loss: 0.0371
+2026-04-28 19:34:51,349 - INFO - New best model saved with Val loss 0.0371
+2026-04-28 19:36:30,870 - INFO - ====> DDPM Epoch: 2 Train Loss: 0.0342 | Val Loss: 0.0309
+2026-04-28 19:36:44,555 - INFO - New best model saved with Val loss 0.0309
+2026-04-28 19:38:23,920 - INFO - ====> DDPM Epoch: 3 Train Loss: 0.0308 | Val Loss: 0.0289
+2026-04-28 19:38:37,674 - INFO - New best model saved with Val loss 0.0289
+2026-04-28 19:40:17,149 - INFO - ====> DDPM Epoch: 4 Train Loss: 0.0289 | Val Loss: 0.0275
+2026-04-28 19:40:30,860 - INFO - New best model saved with Val loss 0.0275
+2026-04-28 19:42:10,379 - INFO - ====> DDPM Epoch: 5 Train Loss: 0.0278 | Val Loss: 0.0270
+2026-04-28 19:42:24,099 - INFO - New best model saved with Val loss 0.0270
+2026-04-28 19:44:03,613 - INFO - ====> DDPM Epoch: 6 Train Loss: 0.0269 | Val Loss: 0.0260
+2026-04-28 19:44:17,342 - INFO - New best model saved with Val loss 0.0260
+2026-04-28 19:45:56,903 - INFO - ====> DDPM Epoch: 7 Train Loss: 0.0262 | Val Loss: 0.0254
+2026-04-28 19:46:10,588 - INFO - New best model saved with Val loss 0.0254
+2026-04-28 19:47:50,132 - INFO - ====> DDPM Epoch: 8 Train Loss: 0.0258 | Val Loss: 0.0254
+2026-04-28 19:49:43,368 - INFO - ====> DDPM Epoch: 9 Train Loss: 0.0251 | Val Loss: 0.0256
+2026-04-28 19:51:36,580 - INFO - ====> DDPM Epoch: 10 Train Loss: 0.0250 | Val Loss: 0.0250
+2026-04-28 19:51:50,293 - INFO - New best model saved with Val loss 0.0250
+2026-04-28 19:53:29,844 - INFO - ====> DDPM Epoch: 11 Train Loss: 0.0252 | Val Loss: 0.0247
+2026-04-28 19:53:43,543 - INFO - New best model saved with Val loss 0.0247
+2026-04-28 19:55:23,082 - INFO - ====> DDPM Epoch: 12 Train Loss: 0.0246 | Val Loss: 0.0255
+2026-04-28 19:57:16,319 - INFO - ====> DDPM Epoch: 13 Train Loss: 0.0246 | Val Loss: 0.0248
+2026-04-28 19:59:09,597 - INFO - ====> DDPM Epoch: 14 Train Loss: 0.0239 | Val Loss: 0.0236
+2026-04-28 19:59:23,347 - INFO - New best model saved with Val loss 0.0236
+2026-04-28 20:01:02,873 - INFO - ====> DDPM Epoch: 15 Train Loss: 0.0238 | Val Loss: 0.0245
+2026-04-28 20:02:56,040 - INFO - ====> DDPM Epoch: 16 Train Loss: 0.0236 | Val Loss: 0.0232
+2026-04-28 20:03:09,743 - INFO - New best model saved with Val loss 0.0232
+2026-04-28 20:04:49,307 - INFO - ====> DDPM Epoch: 17 Train Loss: 0.0237 | Val Loss: 0.0241
+2026-04-28 20:06:42,560 - INFO - ====> DDPM Epoch: 18 Train Loss: 0.0236 | Val Loss: 0.0230
+2026-04-28 20:06:56,276 - INFO - New best model saved with Val loss 0.0230
+2026-04-28 20:08:35,885 - INFO - ====> DDPM Epoch: 19 Train Loss: 0.0233 | Val Loss: 0.0230
+2026-04-28 20:10:29,077 - INFO - ====> DDPM Epoch: 20 Train Loss: 0.0235 | Val Loss: 0.0228
+2026-04-28 20:10:42,799 - INFO - New best model saved with Val loss 0.0228
+2026-04-28 20:12:22,378 - INFO - ====> DDPM Epoch: 21 Train Loss: 0.0233 | Val Loss: 0.0237
+2026-04-28 20:14:15,757 - INFO - ====> DDPM Epoch: 22 Train Loss: 0.0231 | Val Loss: 0.0231
+2026-04-28 20:16:09,002 - INFO - ====> DDPM Epoch: 23 Train Loss: 0.0229 | Val Loss: 0.0235
+2026-04-28 20:18:02,246 - INFO - ====> DDPM Epoch: 24 Train Loss: 0.0228 | Val Loss: 0.0230
+2026-04-28 20:19:55,477 - INFO - ====> DDPM Epoch: 25 Train Loss: 0.0230 | Val Loss: 0.0235
+2026-04-28 20:21:48,773 - INFO - ====> DDPM Epoch: 26 Train Loss: 0.0230 | Val Loss: 0.0227
+2026-04-28 20:22:02,472 - INFO - New best model saved with Val loss 0.0227
+2026-04-28 20:23:42,212 - INFO - ====> DDPM Epoch: 27 Train Loss: 0.0228 | Val Loss: 0.0225
+2026-04-28 20:23:56,348 - INFO - New best model saved with Val loss 0.0225
+2026-04-28 20:25:36,606 - INFO - ====> DDPM Epoch: 28 Train Loss: 0.0227 | Val Loss: 0.0226
+2026-04-28 20:27:30,410 - INFO - ====> DDPM Epoch: 29 Train Loss: 0.0230 | Val Loss: 0.0228
+2026-04-28 20:29:24,359 - INFO - ====> DDPM Epoch: 30 Train Loss: 0.0226 | Val Loss: 0.0221
+2026-04-28 20:29:38,288 - INFO - New best model saved with Val loss 0.0221
+2026-04-28 20:31:18,551 - INFO - ====> DDPM Epoch: 31 Train Loss: 0.0227 | Val Loss: 0.0219
+2026-04-28 20:31:32,314 - INFO - New best model saved with Val loss 0.0219
+2026-04-28 20:33:12,284 - INFO - ====> DDPM Epoch: 32 Train Loss: 0.0224 | Val Loss: 0.0224
+2026-04-28 20:35:06,094 - INFO - ====> DDPM Epoch: 33 Train Loss: 0.0225 | Val Loss: 0.0224
+2026-04-28 20:36:59,808 - INFO - ====> DDPM Epoch: 34 Train Loss: 0.0226 | Val Loss: 0.0229
+2026-04-28 20:38:53,401 - INFO - ====> DDPM Epoch: 35 Train Loss: 0.0224 | Val Loss: 0.0224
+2026-04-28 20:40:46,983 - INFO - ====> DDPM Epoch: 36 Train Loss: 0.0227 | Val Loss: 0.0220
+2026-04-28 20:42:40,613 - INFO - ====> DDPM Epoch: 37 Train Loss: 0.0223 | Val Loss: 0.0231
+2026-04-28 20:44:34,354 - INFO - ====> DDPM Epoch: 38 Train Loss: 0.0220 | Val Loss: 0.0220
+2026-04-28 20:46:28,028 - INFO - ====> DDPM Epoch: 39 Train Loss: 0.0224 | Val Loss: 0.0220
+2026-04-28 20:48:21,643 - INFO - ====> DDPM Epoch: 40 Train Loss: 0.0220 | Val Loss: 0.0223
+2026-04-28 20:50:15,191 - INFO - ====> DDPM Epoch: 41 Train Loss: 0.0221 | Val Loss: 0.0222
+2026-04-28 20:53:01,856 - INFO - ====> DDPM Epoch: 42 Train Loss: 0.0243 | Val Loss: 0.0223
+2026-04-28 20:54:56,049 - INFO - ====> DDPM Epoch: 43 Train Loss: 0.0226 | Val Loss: 0.0230
+2026-04-28 20:56:49,649 - INFO - ====> DDPM Epoch: 44 Train Loss: 0.0223 | Val Loss: 0.0230
+2026-04-28 20:58:43,185 - INFO - ====> DDPM Epoch: 45 Train Loss: 0.0227 | Val Loss: 0.0225
+2026-04-28 21:00:36,738 - INFO - ====> DDPM Epoch: 46 Train Loss: 0.0224 | Val Loss: 0.0224
+2026-04-28 21:02:30,211 - INFO - ====> DDPM Epoch: 47 Train Loss: 0.0222 | Val Loss: 0.0220
+2026-04-28 21:04:23,696 - INFO - ====> DDPM Epoch: 48 Train Loss: 0.0226 | Val Loss: 0.0223
+2026-04-28 21:06:17,011 - INFO - ====> DDPM Epoch: 49 Train Loss: 0.0221 | Val Loss: 0.0219
+2026-04-28 21:08:10,383 - INFO - ====> DDPM Epoch: 50 Train Loss: 0.0222 | Val Loss: 0.0225
+2026-04-28 21:08:24,054 - INFO - Training finished!

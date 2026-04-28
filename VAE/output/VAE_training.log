@@ -1,0 +1,153 @@
+2026-04-28 13:44:27,081 - INFO - Started VAE Training
+2026-04-28 13:44:27,312 - INFO - VAE Model Parameters: 2,600,193
+2026-04-28 13:44:31,520 - INFO - ====> VAE Epoch: 1 Train Loss: 53.6446 | Val Loss: 35.3309 | Train Recon: 48.4065 | Val Recon: 26.3702 | Train KLD: 10.4763 | Val KLD: 17.9214
+2026-04-28 13:44:31,898 - INFO - New best model saved with Val loss 35.3309
+2026-04-28 13:44:35,731 - INFO - ====> VAE Epoch: 2 Train Loss: 29.2532 | Val Loss: 25.7348 | Train Recon: 19.9266 | Val Recon: 16.3496 | Train KLD: 18.6532 | Val KLD: 18.7705
+2026-04-28 13:44:36,100 - INFO - New best model saved with Val loss 25.7348
+2026-04-28 13:44:39,946 - INFO - ====> VAE Epoch: 3 Train Loss: 24.9518 | Val Loss: 23.9952 | Train Recon: 15.1109 | Val Recon: 14.6070 | Train KLD: 19.6819 | Val KLD: 18.7764
+2026-04-28 13:44:40,318 - INFO - New best model saved with Val loss 23.9952
+2026-04-28 13:44:44,213 - INFO - ====> VAE Epoch: 4 Train Loss: 23.7580 | Val Loss: 23.1687 | Train Recon: 13.7027 | Val Recon: 12.8028 | Train KLD: 20.1107 | Val KLD: 20.7318
+2026-04-28 13:44:44,577 - INFO - New best model saved with Val loss 23.1687
+2026-04-28 13:44:48,454 - INFO - ====> VAE Epoch: 5 Train Loss: 23.0973 | Val Loss: 22.5908 | Train Recon: 12.9107 | Val Recon: 12.1305 | Train KLD: 20.3733 | Val KLD: 20.9207
+2026-04-28 13:44:48,852 - INFO - New best model saved with Val loss 22.5908
+2026-04-28 13:44:52,843 - INFO - ====> VAE Epoch: 6 Train Loss: 22.6960 | Val Loss: 22.4686 | Train Recon: 12.4731 | Val Recon: 12.4257 | Train KLD: 20.4457 | Val KLD: 20.0857
+2026-04-28 13:44:53,268 - INFO - New best model saved with Val loss 22.4686
+2026-04-28 13:44:57,187 - INFO - ====> VAE Epoch: 7 Train Loss: 22.3847 | Val Loss: 22.1560 | Train Recon: 12.1753 | Val Recon: 11.8466 | Train KLD: 20.4188 | Val KLD: 20.6188
+2026-04-28 13:44:57,556 - INFO - New best model saved with Val loss 22.1560
+2026-04-28 13:45:01,502 - INFO - ====> VAE Epoch: 8 Train Loss: 22.1258 | Val Loss: 21.8832 | Train Recon: 11.9075 | Val Recon: 11.3693 | Train KLD: 20.4365 | Val KLD: 21.0277
+2026-04-28 13:45:01,893 - INFO - New best model saved with Val loss 21.8832
+2026-04-28 13:45:05,755 - INFO - ====> VAE Epoch: 9 Train Loss: 21.9095 | Val Loss: 21.6931 | Train Recon: 11.7273 | Val Recon: 11.7470 | Train KLD: 20.3644 | Val KLD: 19.8923
+2026-04-28 13:45:06,137 - INFO - New best model saved with Val loss 21.6931
+2026-04-28 13:45:10,030 - INFO - ====> VAE Epoch: 10 Train Loss: 21.7522 | Val Loss: 21.4676 | Train Recon: 11.5766 | Val Recon: 11.1693 | Train KLD: 20.3512 | Val KLD: 20.5967
+2026-04-28 13:45:10,406 - INFO - New best model saved with Val loss 21.4676
+2026-04-28 13:45:14,311 - INFO - ====> VAE Epoch: 11 Train Loss: 21.6114 | Val Loss: 21.4348 | Train Recon: 11.4422 | Val Recon: 10.9998 | Train KLD: 20.3382 | Val KLD: 20.8699
+2026-04-28 13:45:14,691 - INFO - New best model saved with Val loss 21.4348
+2026-04-28 13:45:18,661 - INFO - ====> VAE Epoch: 12 Train Loss: 21.4690 | Val Loss: 21.2478 | Train Recon: 11.3298 | Val Recon: 11.1102 | Train KLD: 20.2785 | Val KLD: 20.2751
+2026-04-28 13:45:19,118 - INFO - New best model saved with Val loss 21.2478
+2026-04-28 13:45:23,093 - INFO - ====> VAE Epoch: 13 Train Loss: 21.3397 | Val Loss: 21.0973 | Train Recon: 11.2182 | Val Recon: 11.0896 | Train KLD: 20.2430 | Val KLD: 20.0155
+2026-04-28 13:45:23,474 - INFO - New best model saved with Val loss 21.0973
+2026-04-28 13:45:27,430 - INFO - ====> VAE Epoch: 14 Train Loss: 21.2356 | Val Loss: 21.0682 | Train Recon: 11.1289 | Val Recon: 11.0357 | Train KLD: 20.2134 | Val KLD: 20.0651
+2026-04-28 13:45:27,792 - INFO - New best model saved with Val loss 21.0682
+2026-04-28 13:45:31,741 - INFO - ====> VAE Epoch: 15 Train Loss: 21.1443 | Val Loss: 20.9905 | Train Recon: 11.0730 | Val Recon: 11.3119 | Train KLD: 20.1426 | Val KLD: 19.3572
+2026-04-28 13:45:32,145 - INFO - New best model saved with Val loss 20.9905
+2026-04-28 13:45:36,070 - INFO - ====> VAE Epoch: 16 Train Loss: 21.0338 | Val Loss: 21.2756 | Train Recon: 10.9823 | Val Recon: 10.9882 | Train KLD: 20.1030 | Val KLD: 20.5748
+2026-04-28 13:45:40,337 - INFO - ====> VAE Epoch: 17 Train Loss: 20.9642 | Val Loss: 20.8715 | Train Recon: 10.9244 | Val Recon: 11.0050 | Train KLD: 20.0797 | Val KLD: 19.7329
+2026-04-28 13:45:40,784 - INFO - New best model saved with Val loss 20.8715
+2026-04-28 13:45:44,512 - INFO - ====> VAE Epoch: 18 Train Loss: 20.8718 | Val Loss: 20.7566 | Train Recon: 10.8410 | Val Recon: 10.9186 | Train KLD: 20.0616 | Val KLD: 19.6759
+2026-04-28 13:45:44,888 - INFO - New best model saved with Val loss 20.7566
+2026-04-28 13:45:48,683 - INFO - ====> VAE Epoch: 19 Train Loss: 20.8249 | Val Loss: 20.6924 | Train Recon: 10.7903 | Val Recon: 10.7288 | Train KLD: 20.0693 | Val KLD: 19.9272
+2026-04-28 13:45:49,053 - INFO - New best model saved with Val loss 20.6924
+2026-04-28 13:45:52,908 - INFO - ====> VAE Epoch: 20 Train Loss: 20.7537 | Val Loss: 20.6043 | Train Recon: 10.7477 | Val Recon: 10.5680 | Train KLD: 20.0119 | Val KLD: 20.0726
+2026-04-28 13:45:53,395 - INFO - New best model saved with Val loss 20.6043
+2026-04-28 13:45:57,415 - INFO - ====> VAE Epoch: 21 Train Loss: 20.6814 | Val Loss: 20.6463 | Train Recon: 10.6967 | Val Recon: 10.8423 | Train KLD: 19.9694 | Val KLD: 19.6080
+2026-04-28 13:46:01,991 - INFO - ====> VAE Epoch: 22 Train Loss: 20.6172 | Val Loss: 20.6615 | Train Recon: 10.6528 | Val Recon: 10.4690 | Train KLD: 19.9290 | Val KLD: 20.3851
+2026-04-28 13:46:06,535 - INFO - ====> VAE Epoch: 23 Train Loss: 20.5915 | Val Loss: 20.4442 | Train Recon: 10.6214 | Val Recon: 10.5797 | Train KLD: 19.9401 | Val KLD: 19.7289
+2026-04-28 13:46:06,954 - INFO - New best model saved with Val loss 20.4442
+2026-04-28 13:46:11,115 - INFO - ====> VAE Epoch: 24 Train Loss: 20.5449 | Val Loss: 20.4060 | Train Recon: 10.5843 | Val Recon: 10.4353 | Train KLD: 19.9213 | Val KLD: 19.9414
+2026-04-28 13:46:11,543 - INFO - New best model saved with Val loss 20.4060
+2026-04-28 13:46:15,696 - INFO - ====> VAE Epoch: 25 Train Loss: 20.4662 | Val Loss: 20.3620 | Train Recon: 10.5228 | Val Recon: 10.5961 | Train KLD: 19.8867 | Val KLD: 19.5319
+2026-04-28 13:46:16,092 - INFO - New best model saved with Val loss 20.3620
+2026-04-28 13:46:20,007 - INFO - ====> VAE Epoch: 26 Train Loss: 20.4340 | Val Loss: 20.3324 | Train Recon: 10.4912 | Val Recon: 10.6113 | Train KLD: 19.8855 | Val KLD: 19.4422
+2026-04-28 13:46:20,387 - INFO - New best model saved with Val loss 20.3324
+2026-04-28 13:46:24,441 - INFO - ====> VAE Epoch: 27 Train Loss: 20.3761 | Val Loss: 20.2680 | Train Recon: 10.4548 | Val Recon: 10.3414 | Train KLD: 19.8427 | Val KLD: 19.8531
+2026-04-28 13:46:24,816 - INFO - New best model saved with Val loss 20.2680
+2026-04-28 13:46:28,790 - INFO - ====> VAE Epoch: 28 Train Loss: 20.3630 | Val Loss: 20.5722 | Train Recon: 10.4558 | Val Recon: 10.7588 | Train KLD: 19.8143 | Val KLD: 19.6269
+2026-04-28 13:46:33,416 - INFO - ====> VAE Epoch: 29 Train Loss: 20.3306 | Val Loss: 20.2901 | Train Recon: 10.4314 | Val Recon: 10.1870 | Train KLD: 19.7985 | Val KLD: 20.2063
+2026-04-28 13:46:37,885 - INFO - ====> VAE Epoch: 30 Train Loss: 20.2667 | Val Loss: 20.2286 | Train Recon: 10.3809 | Val Recon: 10.2626 | Train KLD: 19.7716 | Val KLD: 19.9320
+2026-04-28 13:46:38,257 - INFO - New best model saved with Val loss 20.2286
+2026-04-28 13:46:42,295 - INFO - ====> VAE Epoch: 31 Train Loss: 20.2610 | Val Loss: 20.1759 | Train Recon: 10.3740 | Val Recon: 10.5546 | Train KLD: 19.7739 | Val KLD: 19.2426
+2026-04-28 13:46:42,669 - INFO - New best model saved with Val loss 20.1759
+2026-04-28 13:46:46,618 - INFO - ====> VAE Epoch: 32 Train Loss: 20.2142 | Val Loss: 20.1532 | Train Recon: 10.3429 | Val Recon: 10.4424 | Train KLD: 19.7427 | Val KLD: 19.4216
+2026-04-28 13:46:47,039 - INFO - New best model saved with Val loss 20.1532
+2026-04-28 13:46:51,025 - INFO - ====> VAE Epoch: 33 Train Loss: 20.1554 | Val Loss: 20.1845 | Train Recon: 10.3020 | Val Recon: 10.3310 | Train KLD: 19.7069 | Val KLD: 19.7071
+2026-04-28 13:46:55,645 - INFO - ====> VAE Epoch: 34 Train Loss: 20.1205 | Val Loss: 20.0929 | Train Recon: 10.2692 | Val Recon: 10.2600 | Train KLD: 19.7025 | Val KLD: 19.6658
+2026-04-28 13:46:56,166 - INFO - New best model saved with Val loss 20.0929
+2026-04-28 13:47:00,117 - INFO - ====> VAE Epoch: 35 Train Loss: 20.1174 | Val Loss: 20.2409 | Train Recon: 10.2640 | Val Recon: 10.5423 | Train KLD: 19.7068 | Val KLD: 19.3971
+2026-04-28 13:47:04,472 - INFO - ====> VAE Epoch: 36 Train Loss: 20.0800 | Val Loss: 20.1624 | Train Recon: 10.2441 | Val Recon: 10.4138 | Train KLD: 19.6718 | Val KLD: 19.4973
+2026-04-28 13:47:08,821 - INFO - ====> VAE Epoch: 37 Train Loss: 20.0643 | Val Loss: 20.0104 | Train Recon: 10.2232 | Val Recon: 10.2067 | Train KLD: 19.6820 | Val KLD: 19.6073
+2026-04-28 13:47:09,246 - INFO - New best model saved with Val loss 20.0104
+2026-04-28 13:47:13,213 - INFO - ====> VAE Epoch: 38 Train Loss: 20.0387 | Val Loss: 20.0169 | Train Recon: 10.2111 | Val Recon: 10.3235 | Train KLD: 19.6552 | Val KLD: 19.3867
+2026-04-28 13:47:17,575 - INFO - ====> VAE Epoch: 39 Train Loss: 19.9915 | Val Loss: 19.9567 | Train Recon: 10.1760 | Val Recon: 10.2278 | Train KLD: 19.6311 | Val KLD: 19.4577
+2026-04-28 13:47:17,978 - INFO - New best model saved with Val loss 19.9567
+2026-04-28 13:47:21,974 - INFO - ====> VAE Epoch: 40 Train Loss: 20.0119 | Val Loss: 20.0337 | Train Recon: 10.1765 | Val Recon: 10.1993 | Train KLD: 19.6709 | Val KLD: 19.6688
+2026-04-28 13:47:26,298 - INFO - ====> VAE Epoch: 41 Train Loss: 19.9701 | Val Loss: 20.3603 | Train Recon: 10.1499 | Val Recon: 10.8952 | Train KLD: 19.6405 | Val KLD: 18.9302
+2026-04-28 13:47:30,576 - INFO - ====> VAE Epoch: 42 Train Loss: 19.9494 | Val Loss: 19.9042 | Train Recon: 10.1477 | Val Recon: 10.1005 | Train KLD: 19.6032 | Val KLD: 19.6074
+2026-04-28 13:47:30,956 - INFO - New best model saved with Val loss 19.9042
+2026-04-28 13:47:34,887 - INFO - ====> VAE Epoch: 43 Train Loss: 19.8994 | Val Loss: 20.0506 | Train Recon: 10.1134 | Val Recon: 10.4671 | Train KLD: 19.5720 | Val KLD: 19.1669
+2026-04-28 13:47:39,179 - INFO - ====> VAE Epoch: 44 Train Loss: 19.8946 | Val Loss: 19.9162 | Train Recon: 10.0944 | Val Recon: 10.3543 | Train KLD: 19.6004 | Val KLD: 19.1238
+2026-04-28 13:47:43,521 - INFO - ====> VAE Epoch: 45 Train Loss: 19.8949 | Val Loss: 19.9078 | Train Recon: 10.0933 | Val Recon: 10.2041 | Train KLD: 19.6031 | Val KLD: 19.4074
+2026-04-28 13:47:47,854 - INFO - ====> VAE Epoch: 46 Train Loss: 19.8608 | Val Loss: 19.8131 | Train Recon: 10.0683 | Val Recon: 9.9340 | Train KLD: 19.5851 | Val KLD: 19.7583
+2026-04-28 13:47:48,252 - INFO - New best model saved with Val loss 19.8131
+2026-04-28 13:47:52,217 - INFO - ====> VAE Epoch: 47 Train Loss: 19.8200 | Val Loss: 19.8021 | Train Recon: 10.0383 | Val Recon: 10.2352 | Train KLD: 19.5633 | Val KLD: 19.1338
+2026-04-28 13:47:52,607 - INFO - New best model saved with Val loss 19.8021
+2026-04-28 13:47:56,571 - INFO - ====> VAE Epoch: 48 Train Loss: 19.8203 | Val Loss: 19.8195 | Train Recon: 10.0398 | Val Recon: 10.1725 | Train KLD: 19.5610 | Val KLD: 19.2941
+2026-04-28 13:48:00,895 - INFO - ====> VAE Epoch: 49 Train Loss: 19.7842 | Val Loss: 19.7606 | Train Recon: 10.0108 | Val Recon: 10.1218 | Train KLD: 19.5468 | Val KLD: 19.2777
+2026-04-28 13:48:01,275 - INFO - New best model saved with Val loss 19.7606
+2026-04-28 13:48:05,349 - INFO - ====> VAE Epoch: 50 Train Loss: 19.7616 | Val Loss: 19.8069 | Train Recon: 9.9911 | Val Recon: 10.2140 | Train KLD: 19.5410 | Val KLD: 19.1859
+2026-04-28 13:48:09,675 - INFO - ====> VAE Epoch: 51 Train Loss: 19.7809 | Val Loss: 19.9296 | Train Recon: 10.0125 | Val Recon: 10.2386 | Train KLD: 19.5369 | Val KLD: 19.3821
+2026-04-28 13:48:14,051 - INFO - ====> VAE Epoch: 52 Train Loss: 19.7455 | Val Loss: 20.0061 | Train Recon: 9.9812 | Val Recon: 10.1231 | Train KLD: 19.5286 | Val KLD: 19.7661
+2026-04-28 13:48:18,389 - INFO - ====> VAE Epoch: 53 Train Loss: 19.7377 | Val Loss: 19.7891 | Train Recon: 9.9846 | Val Recon: 9.6211 | Train KLD: 19.5062 | Val KLD: 20.3359
+2026-04-28 13:48:22,727 - INFO - ====> VAE Epoch: 54 Train Loss: 19.7379 | Val Loss: 19.8244 | Train Recon: 9.9720 | Val Recon: 10.0652 | Train KLD: 19.5318 | Val KLD: 19.5184
+2026-04-28 13:48:27,034 - INFO - ====> VAE Epoch: 55 Train Loss: 19.6952 | Val Loss: 19.7029 | Train Recon: 9.9415 | Val Recon: 10.1430 | Train KLD: 19.5074 | Val KLD: 19.1198
+2026-04-28 13:48:27,413 - INFO - New best model saved with Val loss 19.7029
+2026-04-28 13:48:31,368 - INFO - ====> VAE Epoch: 56 Train Loss: 19.6929 | Val Loss: 19.7380 | Train Recon: 9.9316 | Val Recon: 10.2950 | Train KLD: 19.5225 | Val KLD: 18.8860
+2026-04-28 13:48:36,023 - INFO - ====> VAE Epoch: 57 Train Loss: 19.6802 | Val Loss: 19.7442 | Train Recon: 9.9487 | Val Recon: 10.0218 | Train KLD: 19.4629 | Val KLD: 19.4449
+2026-04-28 13:48:40,437 - INFO - ====> VAE Epoch: 58 Train Loss: 19.6654 | Val Loss: 19.6598 | Train Recon: 9.9264 | Val Recon: 9.8849 | Train KLD: 19.4780 | Val KLD: 19.5497
+2026-04-28 13:48:40,837 - INFO - New best model saved with Val loss 19.6598
+2026-04-28 13:48:44,908 - INFO - ====> VAE Epoch: 59 Train Loss: 19.6514 | Val Loss: 19.6837 | Train Recon: 9.9211 | Val Recon: 9.8483 | Train KLD: 19.4607 | Val KLD: 19.6708
+2026-04-28 13:48:49,182 - INFO - ====> VAE Epoch: 60 Train Loss: 19.6312 | Val Loss: 19.7419 | Train Recon: 9.8895 | Val Recon: 10.5321 | Train KLD: 19.4835 | Val KLD: 18.4196
+2026-04-28 13:48:53,844 - INFO - ====> VAE Epoch: 61 Train Loss: 19.6191 | Val Loss: 19.6445 | Train Recon: 9.8945 | Val Recon: 9.8476 | Train KLD: 19.4493 | Val KLD: 19.5939
+2026-04-28 13:48:54,268 - INFO - New best model saved with Val loss 19.6445
+2026-04-28 13:48:58,288 - INFO - ====> VAE Epoch: 62 Train Loss: 19.5920 | Val Loss: 19.6274 | Train Recon: 9.8669 | Val Recon: 10.1916 | Train KLD: 19.4502 | Val KLD: 18.8717
+2026-04-28 13:48:58,744 - INFO - New best model saved with Val loss 19.6274
+2026-04-28 13:49:03,048 - INFO - ====> VAE Epoch: 63 Train Loss: 19.5878 | Val Loss: 19.6530 | Train Recon: 9.8676 | Val Recon: 10.3374 | Train KLD: 19.4406 | Val KLD: 18.6313
+2026-04-28 13:49:07,537 - INFO - ====> VAE Epoch: 64 Train Loss: 19.5915 | Val Loss: 19.6100 | Train Recon: 9.8670 | Val Recon: 9.9688 | Train KLD: 19.4490 | Val KLD: 19.2825
+2026-04-28 13:49:07,915 - INFO - New best model saved with Val loss 19.6100
+2026-04-28 13:49:11,832 - INFO - ====> VAE Epoch: 65 Train Loss: 19.5562 | Val Loss: 19.5625 | Train Recon: 9.8438 | Val Recon: 10.1078 | Train KLD: 19.4248 | Val KLD: 18.9093
+2026-04-28 13:49:12,213 - INFO - New best model saved with Val loss 19.5625
+2026-04-28 13:49:16,420 - INFO - ====> VAE Epoch: 66 Train Loss: 19.5581 | Val Loss: 19.5642 | Train Recon: 9.8434 | Val Recon: 9.9785 | Train KLD: 19.4294 | Val KLD: 19.1714
+2026-04-28 13:49:21,002 - INFO - ====> VAE Epoch: 67 Train Loss: 19.5467 | Val Loss: 19.5561 | Train Recon: 9.8322 | Val Recon: 9.7417 | Train KLD: 19.4289 | Val KLD: 19.6289
+2026-04-28 13:49:21,381 - INFO - New best model saved with Val loss 19.5561
+2026-04-28 13:49:25,401 - INFO - ====> VAE Epoch: 68 Train Loss: 19.5194 | Val Loss: 19.6537 | Train Recon: 9.8134 | Val Recon: 10.0377 | Train KLD: 19.4121 | Val KLD: 19.2319
+2026-04-28 13:49:29,709 - INFO - ====> VAE Epoch: 69 Train Loss: 19.5309 | Val Loss: 19.5479 | Train Recon: 9.8159 | Val Recon: 9.9908 | Train KLD: 19.4300 | Val KLD: 19.1142
+2026-04-28 13:49:30,108 - INFO - New best model saved with Val loss 19.5479
+2026-04-28 13:49:34,225 - INFO - ====> VAE Epoch: 70 Train Loss: 19.5237 | Val Loss: 19.5117 | Train Recon: 9.8033 | Val Recon: 9.9808 | Train KLD: 19.4408 | Val KLD: 19.0619
+2026-04-28 13:49:34,636 - INFO - New best model saved with Val loss 19.5117
+2026-04-28 13:49:38,544 - INFO - ====> VAE Epoch: 71 Train Loss: 19.4988 | Val Loss: 19.4938 | Train Recon: 9.7988 | Val Recon: 9.8557 | Train KLD: 19.4001 | Val KLD: 19.2762
+2026-04-28 13:49:38,922 - INFO - New best model saved with Val loss 19.4938
+2026-04-28 13:49:42,881 - INFO - ====> VAE Epoch: 72 Train Loss: 19.4881 | Val Loss: 19.5167 | Train Recon: 9.7816 | Val Recon: 9.7787 | Train KLD: 19.4131 | Val KLD: 19.4760
+2026-04-28 13:49:47,339 - INFO - ====> VAE Epoch: 73 Train Loss: 19.4756 | Val Loss: 19.4773 | Train Recon: 9.7703 | Val Recon: 9.7169 | Train KLD: 19.4105 | Val KLD: 19.5207
+2026-04-28 13:49:47,770 - INFO - New best model saved with Val loss 19.4773
+2026-04-28 13:49:51,817 - INFO - ====> VAE Epoch: 74 Train Loss: 19.4657 | Val Loss: 19.5335 | Train Recon: 9.7666 | Val Recon: 10.1289 | Train KLD: 19.3982 | Val KLD: 18.8092
+2026-04-28 13:49:56,249 - INFO - ====> VAE Epoch: 75 Train Loss: 19.4645 | Val Loss: 19.6309 | Train Recon: 9.7629 | Val Recon: 9.9583 | Train KLD: 19.4031 | Val KLD: 19.3452
+2026-04-28 13:50:00,596 - INFO - ====> VAE Epoch: 76 Train Loss: 19.4478 | Val Loss: 19.4733 | Train Recon: 9.7581 | Val Recon: 10.1259 | Train KLD: 19.3793 | Val KLD: 18.6949
+2026-04-28 13:50:00,999 - INFO - New best model saved with Val loss 19.4733
+2026-04-28 13:50:05,116 - INFO - ====> VAE Epoch: 77 Train Loss: 19.4411 | Val Loss: 19.5171 | Train Recon: 9.7592 | Val Recon: 9.8775 | Train KLD: 19.3638 | Val KLD: 19.2792
+2026-04-28 13:50:09,284 - INFO - ====> VAE Epoch: 78 Train Loss: 19.4138 | Val Loss: 19.5709 | Train Recon: 9.7268 | Val Recon: 9.9949 | Train KLD: 19.3739 | Val KLD: 19.1520
+2026-04-28 13:50:13,344 - INFO - ====> VAE Epoch: 79 Train Loss: 19.4124 | Val Loss: 19.4705 | Train Recon: 9.7235 | Val Recon: 9.9307 | Train KLD: 19.3777 | Val KLD: 19.0796
+2026-04-28 13:50:13,733 - INFO - New best model saved with Val loss 19.4705
+2026-04-28 13:50:17,553 - INFO - ====> VAE Epoch: 80 Train Loss: 19.4182 | Val Loss: 19.5740 | Train Recon: 9.7346 | Val Recon: 9.9855 | Train KLD: 19.3673 | Val KLD: 19.1770
+2026-04-28 13:50:21,846 - INFO - ====> VAE Epoch: 81 Train Loss: 19.4094 | Val Loss: 19.5108 | Train Recon: 9.7184 | Val Recon: 9.6424 | Train KLD: 19.3820 | Val KLD: 19.7368
+2026-04-28 13:50:26,237 - INFO - ====> VAE Epoch: 82 Train Loss: 19.3892 | Val Loss: 19.5490 | Train Recon: 9.6998 | Val Recon: 10.0080 | Train KLD: 19.3787 | Val KLD: 19.0820
+2026-04-28 13:50:30,537 - INFO - ====> VAE Epoch: 83 Train Loss: 19.3746 | Val Loss: 19.4635 | Train Recon: 9.7053 | Val Recon: 9.8433 | Train KLD: 19.3384 | Val KLD: 19.2404
+2026-04-28 13:50:30,941 - INFO - New best model saved with Val loss 19.4635
+2026-04-28 13:50:34,909 - INFO - ====> VAE Epoch: 84 Train Loss: 19.3767 | Val Loss: 19.4619 | Train Recon: 9.7076 | Val Recon: 9.7944 | Train KLD: 19.3382 | Val KLD: 19.3350
+2026-04-28 13:50:35,326 - INFO - New best model saved with Val loss 19.4619
+2026-04-28 13:50:39,494 - INFO - ====> VAE Epoch: 85 Train Loss: 19.3688 | Val Loss: 19.4807 | Train Recon: 9.6854 | Val Recon: 9.6337 | Train KLD: 19.3668 | Val KLD: 19.6942
+2026-04-28 13:50:44,790 - INFO - ====> VAE Epoch: 86 Train Loss: 19.3555 | Val Loss: 19.4812 | Train Recon: 9.6765 | Val Recon: 9.6467 | Train KLD: 19.3579 | Val KLD: 19.6690
+2026-04-28 13:50:52,410 - INFO - ====> VAE Epoch: 87 Train Loss: 19.3535 | Val Loss: 19.3539 | Train Recon: 9.6812 | Val Recon: 9.9750 | Train KLD: 19.3446 | Val KLD: 18.7579
+2026-04-28 13:50:53,263 - INFO - New best model saved with Val loss 19.3539
+2026-04-28 13:51:02,300 - INFO - ====> VAE Epoch: 88 Train Loss: 19.3337 | Val Loss: 19.5790 | Train Recon: 9.6674 | Val Recon: 9.6560 | Train KLD: 19.3327 | Val KLD: 19.8458
+2026-04-28 13:51:08,038 - INFO - ====> VAE Epoch: 89 Train Loss: 19.3178 | Val Loss: 19.4011 | Train Recon: 9.6629 | Val Recon: 9.9234 | Train KLD: 19.3098 | Val KLD: 18.9553
+2026-04-28 13:51:13,784 - INFO - ====> VAE Epoch: 90 Train Loss: 19.3205 | Val Loss: 19.3542 | Train Recon: 9.6599 | Val Recon: 9.8747 | Train KLD: 19.3212 | Val KLD: 18.9592
+2026-04-28 13:51:19,520 - INFO - ====> VAE Epoch: 91 Train Loss: 19.2968 | Val Loss: 19.3934 | Train Recon: 9.6411 | Val Recon: 10.0401 | Train KLD: 19.3114 | Val KLD: 18.7065
+2026-04-28 13:51:24,542 - INFO - ====> VAE Epoch: 92 Train Loss: 19.3067 | Val Loss: 19.4039 | Train Recon: 9.6494 | Val Recon: 9.5809 | Train KLD: 19.3145 | Val KLD: 19.6461
+2026-04-28 13:51:30,311 - INFO - ====> VAE Epoch: 93 Train Loss: 19.2996 | Val Loss: 19.5619 | Train Recon: 9.6339 | Val Recon: 9.7777 | Train KLD: 19.3315 | Val KLD: 19.5684
+2026-04-28 13:51:35,082 - INFO - ====> VAE Epoch: 94 Train Loss: 19.2870 | Val Loss: 19.3825 | Train Recon: 9.6360 | Val Recon: 9.6486 | Train KLD: 19.3020 | Val KLD: 19.4680
+2026-04-28 13:51:39,429 - INFO - ====> VAE Epoch: 95 Train Loss: 19.2822 | Val Loss: 19.3572 | Train Recon: 9.6355 | Val Recon: 9.7313 | Train KLD: 19.2935 | Val KLD: 19.2517
+2026-04-28 13:51:44,331 - INFO - ====> VAE Epoch: 96 Train Loss: 19.2938 | Val Loss: 19.4238 | Train Recon: 9.6367 | Val Recon: 9.7189 | Train KLD: 19.3142 | Val KLD: 19.4098
+2026-04-28 13:51:48,777 - INFO - ====> VAE Epoch: 97 Train Loss: 19.2724 | Val Loss: 19.3847 | Train Recon: 9.6178 | Val Recon: 9.6703 | Train KLD: 19.3092 | Val KLD: 19.4287
+2026-04-28 13:51:53,134 - INFO - ====> VAE Epoch: 98 Train Loss: 19.2703 | Val Loss: 19.3992 | Train Recon: 9.6236 | Val Recon: 9.9700 | Train KLD: 19.2935 | Val KLD: 18.8584
+2026-04-28 13:51:57,534 - INFO - ====> VAE Epoch: 99 Train Loss: 19.2558 | Val Loss: 19.4938 | Train Recon: 9.6064 | Val Recon: 10.1709 | Train KLD: 19.2988 | Val KLD: 18.6458
+2026-04-28 13:52:02,282 - INFO - ====> VAE Epoch: 100 Train Loss: 19.2526 | Val Loss: 19.4814 | Train Recon: 9.6022 | Val Recon: 9.8564 | Train KLD: 19.3009 | Val KLD: 19.2501
+2026-04-28 13:52:02,751 - INFO - Training finished!
